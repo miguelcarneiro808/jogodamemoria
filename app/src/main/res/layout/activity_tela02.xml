@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#CDDC39"
+    android:background="#A03535"
     android:orientation="vertical"
     tools:context=".Tela02">
 
@@ -27,6 +27,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Nome"
+                android:textColor="#5E87DB"
                 android:textSize="24sp" />
 
             <EditText
@@ -34,8 +35,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:backgroundTint="#7395F2"
                 android:ems="10"
-                android:inputType="text" />
+                android:inputType="text"
+                android:textColor="#FFE7E7"
+                android:textColorHighlight="#B48C8C"
+                android:textColorHint="#FFFEFE" />
         </LinearLayout>
 
         <LinearLayout
@@ -49,6 +54,8 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Idade"
+                android:textColor="#8995FF"
+                android:textColorLink="#7C3232"
                 android:textSize="24sp" />
 
             <EditText
@@ -56,6 +63,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:backgroundTint="#6090FF"
                 android:ems="10"
                 android:inputType="text" />
         </LinearLayout>
@@ -72,7 +80,11 @@
             android:id="@+id/button2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:backgroundTint="#323C2E"
             android:text="IR"
-            android:textSize="34sp" />
+            android:textColor="#9892FF80"
+            android:textSize="34sp"
+            app:iconTint="#BD4747"
+            app:strokeColor="#904A4A" />
     </LinearLayout>
 </LinearLayout>

@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#150223"
     android:orientation="vertical"
     tools:context=".MainActivity">
 
@@ -19,6 +20,7 @@
             android:id="@+id/imageView"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:tint="#C0FFCE00"
             app:srcCompat="@drawable/ic_action_name" />
     </LinearLayout>
 
@@ -33,7 +35,13 @@
             android:id="@+id/button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:backgroundTint="#DC87D8"
             android:text="Entrar"
-            android:textSize="34sp" />
+            android:textColor="#F7231C03"
+            android:textColorHint="#000000"
+            android:textColorLink="#894C4C"
+            android:textSize="34sp"
+            app:iconTint="#AD4040"
+            app:rippleColor="#A95050" />
     </LinearLayout>
 </LinearLayout>
