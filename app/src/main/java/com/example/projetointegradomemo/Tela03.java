@@ -18,7 +18,7 @@ import androidx.core.view.WindowInsetsCompat;
 import java.util.ArrayList;
 import java.util.Collections;
 
-public class Tela03 extends AppCompatActivity implements View.OnClickListener, Runnable {
+public class    Tela03 extends AppCompatActivity implements View.OnClickListener, Runnable {
     private TextView textoDoNome;
     private ImageView img1, img2, img3, img4;
     private ImageView imgTocado1, imgTocado2;
